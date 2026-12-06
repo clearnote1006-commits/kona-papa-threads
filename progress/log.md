@@ -7,6 +7,7 @@
 - 投稿案づくりのスキル `threads-post-ideas` を追加（`.claude/skills/threads-post-ideas/SKILL.md`）
 - 投稿・数値の更新はなし
 - スキルの試しとして、ネタ「夜泣きの復活」で投稿案を3つ作成（`posts/drafts/2026-12-06.md`）。おすすめは質問で締める案B。投稿するかは未確認
+- 案Bを投稿（T006として `posts/posts.csv` に登録）。反応は未確認
 
 ## 2026-11-25（2）
 
