@@ -23,10 +23,13 @@ Threadsアカウント（こなパパ。）の運営情報を管理するリポ�
 .
 ├── README.md              … このファイル。運営概要と使い方
 ├── CLAUDE.md              … AIセッション向けの引き継ぎガイド
+├── .claude/skills/
+│   └── threads-post-ideas/ … 投稿案づくりの手順（/threads-post-ideas）
 ├── policy/
 │   └── operation-policy.md … 運営方針
 ├── posts/
 │   ├── README.md          … 投稿一覧の列の説明
+│   ├── drafts/            … 投稿案（スキルで作ったもの）
 │   └── posts.csv          … 投稿の管理表
 └── progress/
     ├── README.md          … 進捗記録の書き方
@@ -42,6 +45,8 @@ Threadsアカウント（こなパパ。）の運営情報を管理するリポ�
 2. フォロワー数などを確認したら `progress/metrics.csv` に1行追加する
 3. やったこと・気づいたことは `progress/log.md` に追記する
 4. 最後に `progress/status.md` の最新状況を書き換える
+
+投稿案は、Claude Code で `/threads-post-ideas` と入力し、ネタ（実際にあった出来事）を伝えると作れます。
 
 ## 記録のルール
 
