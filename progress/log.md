@@ -23,3 +23,8 @@
 ## 2026-11-25
 
 - Threads運営記録用のリポジトリを作成（`kona-papa-room` と同じ構成）
+
+## 2026-12-15（続き）
+
+- ビン兄の設定画を確かめるチェック表 `character/bin-nii/review_checklist.md` を追加
+- 次：運営者がMuseで `muse_request_v1.md` を使って設定画を作る
